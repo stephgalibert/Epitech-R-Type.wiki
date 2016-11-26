@@ -108,6 +108,10 @@ private:
 ```
 **The method declaration in .cpp file must follow the prototype order.**
 
+## Includes
+
+Except exceptions, the #includes must be in the .hpp of the class.
+
 ## Naming
 #### File Names
 Filenames should be all lowercase and use underscores (_) as delimiter.   
