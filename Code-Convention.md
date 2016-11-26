@@ -81,6 +81,10 @@ Example:
 class MyClass : public OtherClass
 {
 public:
+  static const int StaticIntVariable = 0;
+  static void StaticFunction(void);
+
+public:
   MyClass(void);  
   MyClass(int var);
   ~MyClass(void);
