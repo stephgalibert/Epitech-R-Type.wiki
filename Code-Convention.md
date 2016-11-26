@@ -53,8 +53,8 @@ void funDeclaration(int nb)
 
 void emptyFunction(void)
 {
-```
 }
+```
 
 ## Classes
 
