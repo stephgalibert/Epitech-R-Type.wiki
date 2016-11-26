@@ -108,21 +108,21 @@ private:
 };
 
 //.cpp:
-  MyClass::MyClass(void)
-     : _someVar(0), someOtherVar(1)
-  {
-  }
+MyClass::MyClass(void)
+   : _someVar(0), someOtherVar(1)
+{
+}
 
-  MyClass::MyClass(int var)
-     : _someVar(var), _someOtherVar(1)
-  {
-  }
+MyClass::MyClass(int var)
+   : _someVar(var), _someOtherVar(1)
+{
+}
 
-  MyClass::~MyClass(void)
-  {
-  }
+MyClass::~MyClass(void)
+{
+}
 
-  // ...
+// ...
 
 ```
 **The method declaration in .cpp file must follow the prototype order.**
