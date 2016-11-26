@@ -78,6 +78,7 @@ Within each section, the declarations generally should be in the following order
 Example:
 
 ```c++
+//.hpp:
 class MyClass : public OtherClass
 {
 public:
@@ -105,6 +106,24 @@ private:
   int _someVar;
   int _someOtherVar;
 };
+
+//.cpp:
+  MyClass::MyClass(void)
+     : _someVar(0), someOtherVar(1)
+  {
+  }
+
+  MyClass::MyClass(int var)
+     : _someVar(var), _someOtherVar(1)
+  {
+  }
+
+  MyClass::~MyClass(void)
+  {
+  }
+
+  // ...
+
 ```
 **The method declaration in .cpp file must follow the prototype order.**
 
